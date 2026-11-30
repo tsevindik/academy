@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --navy: #1a2b4a;
+    --navy2: #1565c0;
+    --gold: #00acc1;
+    --goldLight: #00bcd4;
+    --goldDim: #00acc1;
+    --bg: #f5f7fa;
+    --border: #d8e2ef;
+    --muted: #4a5d79;
+    --accent: #00acc1;
+    --red: #d32f2f;
+    --amber: #ed6c02;
+    --blue: #1565c0;
+    --adminGreen: #0d47a1;
+
+    --font-display: 'Inter', 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'Inter', 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--navy);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono, .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}

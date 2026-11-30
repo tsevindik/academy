@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="navyBg" x1="0" y1="0" x2="360" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1B2A" />
+      <stop offset="100%" stop-color="#1A2E45" />
+    </linearGradient>
+    <linearGradient id="goldCap" x1="48" y1="52" x2="312" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8C96A" />
+      <stop offset="55%" stop-color="#C9A84C" />
+      <stop offset="100%" stop-color="#A8893C" />
+    </linearGradient>
+  </defs>
+
+  <rect width="360" height="220" rx="28" fill="url(#navyBg)" />
+
+  <!-- Angled Left Roof Text: AKADEMİK -->
+  <text
+    x="112"
+    y="76"
+    transform="rotate(-26.565 112 76)"
+    text-anchor="middle"
+    fill="#E8C96A"
+    font-family="'DM Sans', 'Segoe UI', sans-serif"
+    font-size="19"
+    font-weight="700"
+    letter-spacing="2.5"
+  >
+    AKADEMİK
+  </text>
+
+  <!-- Angled Right Roof Text: KAYNAKLARI -->
+  <text
+    x="248"
+    y="76"
+    transform="rotate(26.565 248 76)"
+    text-anchor="middle"
+    fill="#E8C96A"
+    font-family="'DM Sans', 'Segoe UI', sans-serif"
+    font-size="18.5"
+    font-weight="700"
+    letter-spacing="2"
+  >
+    KAYNAKLARI
+  </text>
+
+  <!-- Mortarboard Top Roof with Curved Cutout Arch -->
+  <path
+    d="M 180 52 L 312 118 L 265 142 L 265 130 Q 180 100 95 130 L 95 142 L 48 118 Z"
+    fill="url(#goldCap)"
+  />
+
+  <!-- Center Text inside Mortarboard: İNSAN -->
+  <text
+    x="180"
+    y="102"
+    text-anchor="middle"
+    fill="#0D1B2A"
+    font-family="'DM Sans', 'Segoe UI', sans-serif"
+    font-size="22"
+    font-weight="800"
+    letter-spacing="3.5"
+  >
+    İNSAN
+  </text>
+
+  <!-- Skullcap Base below Curved Gap -->
+  <path
+    d="M 105 136 Q 180 108 255 136 L 255 176 L 105 176 Z"
+    fill="url(#goldCap)"
+  />
+
+  <!-- Left Hanging Tassel (Cord + Round Knot + Flared Bell Skirt) -->
+  <rect x="68" y="125" width="7" height="31" fill="url(#goldCap)" />
+  <circle cx="71.5" cy="161" r="9.5" fill="url(#goldCap)" />
+  <path
+    d="M 67 168 L 56 190 Q 71.5 198 87 190 L 76 168 Z"
+    fill="url(#goldCap)"
+  />
+</svg>
